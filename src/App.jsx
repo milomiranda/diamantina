@@ -10,7 +10,7 @@ import ComingSoon from '@/pages/ComingSoon';
 
 // Flip this back to false whenever the site's ready to go fully live again —
 // nothing else needs to change, all the real pages/routes below stay intact.
-const UNDER_CONSTRUCTION = true;
+const UNDER_CONSTRUCTION = false;
 
 import Home from '@/pages/Home';
 
